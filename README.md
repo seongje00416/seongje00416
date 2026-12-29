@@ -25,7 +25,7 @@
 
 ### 1. MyABi: 나의 하루를 챙기는 개인 AI 비서
 
-| | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;구&#8288;분&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
 |---|---|
 | **불편** | 매일 아침 폰을 켜서 날씨와 알림을 찾아보고, 매일 쓰는 가계부는 체계적으로 분석하기 어려웠습니다. |
 | **첫 시도** | 로컬 LLM 중심으로 만들었지만, 말을 제대로 이해하지 못해 쓰기 어려웠습니다. |
@@ -39,7 +39,7 @@
 
 ### 2. Pool: 팀원이 서로를 기다리지 않게 하는 AI 도구
 
-| | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;구&#8288;분&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
 |---|---|
 | **불편** | 기획이나 서버 상태를 확인하려면 담당 팀원을 불러야 했고, 에러가 나면 로그부터 직접 찾아봐야 했습니다. |
 | **해결 ①** | GitHub 코드, Notion 기획서, Discord 대화, 서버 상태를 AI가 읽을 수 있도록 MCP 서버를 만들었습니다. |
@@ -52,7 +52,7 @@
 
 ### 3. PickPamine: 출시하고, 운영하고, 멈춰 본 랜덤 맛집 탐험 앱
 
-| | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;구&#8288;분&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
 |---|---|
 | **경험** | 비개발자 팀원 1명과 함께 만들어 출시했고, 2주 동안 41명이 가입했습니다. |
 | **문제 ① 메모리** | 가게 데이터 수집량이 늘자 t3.small의 메모리가 부족해 Kafka가 버티지 못했습니다. |
@@ -76,7 +76,7 @@
 
 ## 🛠 사용하는 기술
 
-| | |
+| 분야 | 기술 |
 |---|---|
 | **Backend** | Java, Spring Boot, Python, gRPC |
 | **Data** | PostgreSQL, MySQL, Redis, Kafka |
